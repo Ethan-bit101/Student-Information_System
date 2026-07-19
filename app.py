@@ -8,7 +8,10 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from functools import wraps
 
 app = Flask(__name__)
-app.secret_key = "student_information_system"
+app.secret_key = os.environ.get(
+    "SECRET_KEY",
+    "student_information_system"
+)
 # ===========================
 # GOOGLE SHEETS AUTHENTICATION
 # ===========================
