@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Edit Student</title>
+</head>
+
+<body>
+
+<h2>Edit Student</h2>
+
+<form action="/update/{{ row }}" method="POST">
+
+    <label>Full Name</label><br>
+    <input
+        type="text"
+        name="fullname"
+        value="{{ student[2] }}"
+        required
+    >
+    <br><br>
+
+    <label>Course</label><br>
+    <input
+        type="text"
+        name="course"
+        value="{{ student[3] }}"
+        required
+    >
+    <br><br>
+
+    <label>Phone Number</label><br>
+    <input
+        type="text"
+        name="phone"
+        value="{{ student[4] }}"
+        required
+    >
+    <br><br>
+
+    <label>Address</label><br>
+    <input
+        type="text"
+        name="address"
+        value="{{ student[5] }}"
+        required
+    >
+    <br><br>
+
+    <button type="submit">
+        Update Student
+    </button>
+
+</form>
+
+<br>
+
+<a href="/index">Back</a>
+
+</body>
+</html>
