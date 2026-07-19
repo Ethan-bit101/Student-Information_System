@@ -1,7 +1,6 @@
 from flask import Flask, render_template, request, redirect, session, flash
 import gspread
 import os
-import json
 from google.oauth2.service_account import Credentials
 from datetime import datetime
 from werkzeug.security import generate_password_hash, check_password_hash
