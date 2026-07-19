@@ -20,10 +20,9 @@ SCOPES = [
     "https://www.googleapis.com/auth/spreadsheets"
 ]
 
-creds = Credentials.from_service_account_file(
-    "credentials.json",
-    scopes=SCOPES
-)
+credentials_info = json.loads(os.environ["GOOGLE_CREDENTIALS"])
+
+creds = Credentials.from_service_account_info(credentials_info, scopes=SCOPES)
 
 client = gspread.authorize(creds)
 
